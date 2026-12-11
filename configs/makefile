@@ -15,7 +15,7 @@ endif
 CSWITCHES=$(CFLAGS) -DNO_TIMER -fpic
 OBJECTS=triangle.o
 SOURCES=triangle.c triangle.h
-TRILIBDEFS=-DTRILIBRARY
+TRILIBDEFS=-DTRILIBRARY -DANSI_DECLARATORS
 
 all: libtriangle.$(STATIC_LIB_EXT) libtriangle.$(SHARED_LIB_EXT)
 

@@ -292,9 +292,15 @@ struct triangulateio {
 };
 
 #ifdef ANSI_DECLARATORS
-extern "C" void triangulate(char *, struct triangulateio *, struct triangulateio *,
+#ifdef __cplusplus
+extern "C" {
+#endif /* __cplusplus */
+void triangulate(char *, struct triangulateio *, struct triangulateio *,
                  struct triangulateio *);
 void trifree(int *memptr);
+#ifdef __cplusplus
+}
+#endif /* __cplusplus */
 #else /* not ANSI_DECLARATORS */
 void triangulate();
 void trifree();
